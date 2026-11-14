@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katana &amp; Crown — Help &amp; Privacy</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --lacquer: #120f0d; --lacquer2: #221a15; --paper: #efe5d2; --dim: rgba(239,229,210,.66);
+    --gold: #c9a24a; --line: rgba(201,162,74,.28); --red: #c0392b; --steel: #8ea3bc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--paper); line-height: 1.6;
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    background: radial-gradient(ellipse at top, rgba(107,42,31,.35), transparent 60%), linear-gradient(var(--lacquer2), var(--lacquer));
+    background-color: var(--lacquer); min-height: 100vh;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; margin-bottom: 36px; }
+  header img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 12px 30px rgba(0,0,0,.55); }
+  h1, h2, h3 { font-family: "New York", "Iowan Old Style", Georgia, serif; font-weight: 600; }
+  h1 { font-size: 34px; letter-spacing: .14em; margin: 22px 0 4px; }
+  h1 .amp { color: var(--gold); font-style: italic; font-weight: 400; letter-spacing: 0; }
+  .tag { color: var(--dim); font-family: Georgia, serif; font-style: italic; margin: 0; }
+  section { border-top: 1px solid var(--line); padding: 26px 0 8px; }
+  h2 { font-size: 24px; margin: 0 0 10px; }
+  h3 { font-size: 18px; margin: 20px 0 4px; }
+  p, li { color: var(--dim); }
+  .sub { font-size: 14px; margin-top: -6px; }
+  .armies { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .army { border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: rgba(255,255,255,.04); }
+  .army b { font-family: Georgia, serif; letter-spacing: .18em; font-size: 13px; }
+  .army.s b { color: #e8806f; } .army.k b { color: var(--steel); }
+  .army p { margin: 6px 0 0; font-size: 15px; }
+  .contact {
+    display: inline-block; margin-top: 8px; padding: 13px 26px; border-radius: 12px; text-decoration: none;
+    color: var(--lacquer); font-family: Georgia, serif; font-weight: 600; letter-spacing: .08em;
+    background: linear-gradient(#e2c072, var(--gold), #8e6e2c);
+  }
+  footer { margin-top: 40px; text-align: center; color: var(--dim); font-size: 14px; }
+  @media (max-width: 480px) { .armies { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="Katana &amp; Crown icon">
+    <h1>KATANA <span class="amp">&amp;</span> CROWN</h1>
+    <p class="tag">Samurai against Knights</p>
+  </header>
+
+  <section>
+    <h2>The battle</h2>
+    <p>Two armies from opposite ends of the world meet on one 9×9 board. Checkmate the enemy king to win.</p>
+    <div class="armies">
+      <div class="army s"><b>SAMURAI</b><p>20 pieces from shogi. Modest alone, but they promote as they push into the last three rows.</p></div>
+      <div class="army k"><b>KNIGHTS</b><p>16 chess pieces led by the Queen. Fewer, stronger, and they move first.</p></div>
+    </div>
+    <p>A captured piece leaves the battle for good — there are no drops.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <h3>Are the two armies even?</h3>
+    <p>No, and that is on purpose. In a full battle the Knights hold the stronger hand. The campaign starts the Samurai on lighter fields and builds toward the full host.</p>
+    <h3>What is included for free?</h3>
+    <p>How to Play, the first campaign chapter, Quick Battle as the Samurai against the Novice general, and the first puzzles. One in-app purchase unlocks the rest: three more chapters, the Knights army, the Warrior and Master generals, Two Generals mode, every puzzle and two more boards.</p>
+    <h3>I bought the full game on another device. How do I get it back?</h3>
+    <p>Open Settings (the gear on the title screen) and tap <em>Restore Purchase</em>.</p>
+    <h3>Can I see letters instead of kanji on the Samurai pieces?</h3>
+    <p>Yes. Settings → Samurai labels → Letters. Tap any piece during a battle to see its name and how it moves.</p>
+    <h3>Does it need an internet connection?</h3>
+    <p>No. Every battle and puzzle runs on your iPhone. Only the purchase uses the App Store.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="sub">Last updated November 14, 2026</p>
+    <p>Katana &amp; Crown does not collect, store or share any personal information.</p>
+    <ul>
+      <li>No account, sign-in or registration.</li>
+      <li>No advertising, analytics or tracking of any kind.</li>
+      <li>No data is sent to our servers. Purchases are handled entirely by Apple's App Store.</li>
+      <li>Your campaign progress, solved puzzles and settings are saved only on your device and are removed when you delete the app.</li>
+    </ul>
+    <p>Because no data is collected, there is nothing to request, correct or delete. If this policy changes, the update will be posted on this page.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Found a bug or have an idea for a new battle? Get in touch.</p>
+    <a class="contact" href="mailto:tajimaru1209@gmail.com?subject=Katana%20%26%20Crown%20Support">EMAIL SUPPORT</a>
+  </section>
+
+  <footer>© 2026 Hiroaki Tajima</footer>
+</div>
+</body>
+</html>
